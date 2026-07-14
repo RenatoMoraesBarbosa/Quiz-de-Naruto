@@ -1,0 +1,30 @@
+.numero_questao {
+    width: 50px;
+    height: 50px;
+    color: blue;
+    border: 2px solid gray;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
+
+    margin: 0 auto;
+}
+
+button {
+    margin-bottom: 15px;
+}
+
+#botao {
+    color: white;
+    background-color: rgb(52, 52, 172);
+    width: 200px;
+    height: 100px;
+    border-radius: 15px;
+}
+
+.perguntas button {
+    width: 100%;
+    height: 50px;
+}
